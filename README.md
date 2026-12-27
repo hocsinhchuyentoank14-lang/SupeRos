@@ -1,6 +1,6 @@
 <div align="center">
 
-# SupeROs · Siêu Cấp OS
+# SupeRos · Siêu Cấp OS
 Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô...
 
 ### Một hệ điều hành. Mọi thế giới ứng dụng. Trí tuệ nhân tạo trong từng nhịp thở.
@@ -18,15 +18,15 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 > **Điều gì xảy ra nếu một hệ điều hành không phải kế thừa 30 năm mã cũ — mà được kiến tạo lại từ trang giấy trắng cho kỷ nguyên AI?**
 
-**SupeROs (Siêu Cấp OS)** không chỉ là một hệ điều hành mới. Đó là một không gian làm việc thống nhất — nơi ranh giới giữa các nền tảng bị xóa nhòa, và AI thực sự trở thành đôi tay thứ hai của bạn.
+**SupeRos (Siêu Cấp OS)** không chỉ là một hệ điều hành mới. Đó là một không gian làm việc thống nhất — nơi ranh giới giữa các nền tảng bị xóa nhòa, và AI thực sự trở thành đôi tay thứ hai của bạn.
 
-### Những điều SupeROs mang lại
+### Những điều SupeRos mang lại
 
 - **Một màn hình — Mọi thế giới ứng dụng**  
   Chạy ứng dụng **Windows**, **macOS**, **Android** và **Linux** cạnh nhau trên cùng một desktop thống nhất. Không cần đổi máy. Không cần chọn phe.
 
 - **Tự học & tự thích nghi với ứng dụng lạ**  
-  Mở một ứng dụng từ hệ sinh thái hoàn toàn xa lạ? SupeROs tự nhận diện, tự thích nghi trong một không gian cô lập và ghi nhớ mãi mãi — từ ứng dụng tiếp theo trở đi, mọi thứ mở lên tự nhiên như sinh ra để dành cho nó.
+  Mở một ứng dụng từ hệ sinh thái hoàn toàn xa lạ? SupeRos tự nhận diện, tự thích nghi trong một không gian cô lập và ghi nhớ mãi mãi — từ ứng dụng tiếp theo trở đi, mọi thứ mở lên tự nhiên như sinh ra để dành cho nó.
 
 - **AI-Native từ cốt lõi — không phải tiện ích gắn thêm**  
   Toàn bộ hệ điều hành được thiết kế để AI hiểu và phối hợp an toàn từ bên trong: gọi trợ lý tức thì ở bất cứ đâu, ra lệnh bằng giọng nói xuyên ứng dụng, và tự động hóa chuỗi công việc phức tạp chỉ bằng một câu nói.
@@ -50,7 +50,7 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 > ### 🔒 Đang hoàn thiện phía sau hậu trường
 > Mã nguồn và bản trải nghiệm chính thức **chưa được mở khóa** tại thời điểm này.  
-> Hãy nhấn ⭐ **Star** để là một trong những người đầu tiên khám phá khi **SupeROs** chính thức ra mắt.
+> Hãy nhấn ⭐ **Star** để là một trong những người đầu tiên khám phá khi **SupeRos** chính thức ra mắt.
 
 ---
 
@@ -58,15 +58,15 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 > **What if an operating system wasn't patched on top of 30-year-old legacy code — but reimagined from a blank slate for the AI era?**
 
-**SupeROs (Siêu Cấp OS)** isn't just another operating system. It's a unified workspace where platform boundaries dissolve and AI becomes a true, trustworthy second pair of hands.
+**SupeRos (Siêu Cấp OS)** isn't just another operating system. It's a unified workspace where platform boundaries dissolve and AI becomes a true, trustworthy second pair of hands.
 
-### What Makes SupeROs Different
+### What Makes SupeRos Different
 
 - **One Desktop — Every App Ecosystem**  
   Run **Windows**, **macOS**, **Android**, and **Linux** apps side by side in a single unified experience. No dual-booting. No picking sides.
 
 - **Adapt Once. Run Everything After.**  
-  Open an unfamiliar app package? SupeROs diagnoses it, adapts inside an isolated space, and remembers what it learned — so every app after that launches effortlessly like a native citizen.
+  Open an unfamiliar app package? SupeRos diagnoses it, adapts inside an isolated space, and remembers what it learned — so every app after that launches effortlessly like a native citizen.
 
 - **AI-Native to the Core — Not Bolted On**  
   The entire operating system speaks AI natively: summon assistance anywhere, control apps seamlessly by voice, and orchestrate multi-app workflows with a single prompt.
@@ -90,13 +90,13 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 > ### 🔒 Taking Shape Behind the Curtain
 > Source code and public builds remain **locked for now**.  
-> Hit ⭐ **Star** to be among the first to see what's coming when **SupeROs** goes live.
+> Hit ⭐ **Star** to be among the first to see what's coming when **SupeRos** goes live.
 
 ---
 
 <div align="center">
 
-**SupeROs · Siêu Cấp OS** — *Built in Pure Rust* 🦀  
+**SupeRos · Siêu Cấp OS** — *Built in Pure Rust* 🦀  
 [@hocsinhchuyentoank14-lang](https://github.com/hocsinhchuyentoank14-lang)
 
 </div>
