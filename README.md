@@ -60,10 +60,6 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/desktop-settings.jpg" alt="Desktop & Cài đặt" /><br />
-      <sub><b>Desktop & Cài đặt hệ thống</b> — Giao diện gọn gàng, điều khiển 1 chạm</sub>
-    </td>
-    <td width="50%" align="center">
       <img src="assets/superfiles.jpg" alt="SuperFiles" /><br />
       <sub><b>SuperFiles</b> — Đa tab, 2 ngăn song song, Clone & Snapshot tức thì</sub>
     </td>
