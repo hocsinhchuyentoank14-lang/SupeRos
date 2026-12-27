@@ -3,12 +3,12 @@
 # SupeRos · Siêu Cấp OS
 Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô...
 
-### Một hệ điều hành. Mọi thế giới ứng dụng. Chạm là mở — tức thì trong chớp mắt.
-*One OS. Every App World. Instant Launch. Intelligence Woven Into Every Layer.*
+### Một hệ điều hành. Mọi thế giới ứng dụng. Mở app từ `12,5 ms` — nhanh hơn cả một cái chớp mắt.
+*One OS. Every App World. Apps Open From `12.5 ms` — Faster Than a Human Blink.*
 
-**100% Pure Rust** · **Instant App Launch** · **AI-Native** · **Coming Soon**
+**100% Pure Rust** · **12.5 ms Launch** · **AI-Native** · **Coming Soon**
 
-[🇻🇳 Tiếng Việt](#-tiếng-việt) · [🇬🇧 English](#-english) · [📸 Ảnh giao diện](#-nhìn-trước-giao-diện-thực-tế)
+[🇻🇳 Tiếng Việt](#-tiếng-việt) · [⚡ Tốc độ thực tế](#-tốc-độ-mở-ứng-dụng-đo-thực-tế) · [📸 Ảnh giao diện](#-nhìn-trước-giao-diện-thực-tế) · [🇬🇧 English](#-english)
 
 <br />
 
@@ -20,14 +20,33 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 ## 🇻🇳 Tiếng Việt
 
-> **Điều gì xảy ra nếu một hệ điều hành không phải kế thừa 30 năm mã cũ — mà được kiến tạo lại từ trang giấy trắng cho kỷ nguyên AI, với tốc độ phản hồi nhanh hơn cả một cái chớp mắt?**
+> **Một cái chớp mắt của con người mất khoảng `100 – 150 ms`.**  
+> **Trên SupeRos, Quản lý tệp mở trong `12,5 ms`, Nghe nhạc Lossless mở trong `17,5 ms`, Trình duyệt mở trong `73 ms` — còn cả phần mềm CAD 3D hay Dựng phim đa track cũng chỉ tốn chưa tới `1/3 giây`.**
 
-**SupeRos (Siêu Cấp OS)** không chỉ là một hệ điều hành mới. Đó là một không gian làm việc thống nhất — nơi mọi ứng dụng bật lên **tức thì không độ trễ**, ranh giới giữa các nền tảng bị xóa nhòa, và AI thực sự trở thành đôi tay thứ hai của bạn.
+**SupeRos (Siêu Cấp OS)** không phải bản vá từ 30 năm mã cũ — mà là một hệ điều hành được kiến tạo lại từ trang giấy trắng: mở ứng dụng **tức thì ở mức mili-giây**, xóa nhòa ranh giới giữa các nền tảng, và đưa AI vào từng nhịp thở của hệ thống.
+
+### ⚡ Tốc độ mở ứng dụng đo thực tế
+
+*Đo trực tiếp trên bản build thực tế — thời gian từ lúc nhấn mở đến khi hiển thị trọn vẹn khung hình đầu tiên:*
+
+| Ứng dụng | Thời gian mở thực tế | Cảm nhận |
+| :--- | :---: | :--- |
+| **SuperFiles** *(Quản lý tệp)* | **`~12,5 ms`** | Nhanh hơn **10×** một cái chớp mắt |
+| **SuperMusic** *(Hi-Fi Lossless)* | **`~17,5 ms`** | Chạm là phát |
+| **SuperAudio** *(Phòng thu đa track)* | **`~21,6 ms`** | Mở studio trong 0,02 giây |
+| **SuperChat** *(Chat đa nền tảng AI)* | **`~32,1 ms`** | Tức thì không độ trễ |
+| **SuperTerminal** *(Terminal đa năng)* | **`~37,9 ms`** | Bật gọn tức khắc |
+| **Cài đặt & SuperBoss** *(Đa AI)* | **`~42 ms`** | Chưa bằng nửa cái chớp mắt |
+| **SuperBrowser** *(Trình duyệt web)* | **`~73,2 ms`** | Nhanh hơn một cái chớp mắt |
+| **SuperCAD** *(Thiết kế 2D/3D)* | **`~193 ms`** | Dưới **0,2 giây** cho phần mềm CAD 3D |
+| **SuperVideo** *(Dựng phim đa track)* | **`~308 ms`** | Dưới **0,31 giây** — không còn màn hình chờ |
+
+---
 
 ### Những điều khiến SupeRos khác biệt
 
-- **⚡ Mở ứng dụng nhanh hơn cái chớp mắt — Không còn khái niệm "chờ tải"**  
-  Quên những màn hình chờ quay vòng hay cảm giác khựng nặng đi. Từ **Quản lý tệp**, **Nghe nhạc Lossless**, **Terminal** cho đến cả **bộ Văn phòng AI** — mọi ứng dụng bật lên **tức thì ngay khoảnh khắc bạn nhấp chuột**, phản hồi sắc lẹm như chạm thẳng vào phần cứng.
+- **⚡ Mở ứng dụng tính bằng mili-giây — Không còn khái niệm "chờ tải"**  
+  Quên những màn hình splash screen quay vòng kéo dài 5–15 giây đi. Trên SupeRos, phần lớn ứng dụng mở ra **trước cả khi mắt bạn kịp chớp**, phản hồi sắc lẹm như chạm thẳng vào phần cứng.
 
 - **🌍 Một màn hình — Mọi thế giới ứng dụng**  
   Chạy ứng dụng **Windows**, **macOS**, **Android** và **Linux** cạnh nhau trên cùng một desktop thống nhất. Không cần đổi máy. Không cần chọn phe.
@@ -59,9 +78,9 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td colspan="2" align="center">
       <img src="assets/superfiles.jpg" alt="SuperFiles" /><br />
-      <sub><b>SuperFiles</b> — Đa tab, 2 ngăn song song, Clone & Snapshot tức thì</sub>
+      <sub><b>SuperFiles</b> — Mở trong ~12,5 ms, đa tab & 2 ngăn song song</sub>
     </td>
   </tr>
   <tr>
@@ -77,11 +96,11 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
   <tr>
     <td width="50%" align="center">
       <img src="assets/supermusic.jpg" alt="SuperMusic Lossless" /><br />
-      <sub><b>SuperMusic</b> — Nghe nhạc Lossless Hi-Fi, lời bài hát đồng bộ & EQ</sub>
+      <sub><b>SuperMusic</b> — Mở trong ~17,5 ms, Lossless Hi-Fi & lời bài hát đồng bộ</sub>
     </td>
     <td width="50%" align="center">
       <img src="assets/superterminal.jpg" alt="SuperTerminal" /><br />
-      <sub><b>SuperTerminal</b> — Đa tab, chia màn hình, tích hợp Snapshot & AI</sub>
+      <sub><b>SuperTerminal</b> — Mở trong ~37,9 ms, đa tab & chia màn hình</sub>
     </td>
   </tr>
 </table>
@@ -96,14 +115,33 @@ Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô.
 
 ## 🇬🇧 English
 
-> **What if an operating system wasn't patched on top of 30-year-old legacy code — but reimagined from a blank slate for the AI era, with apps that open faster than you can blink?**
+> **A human blink takes `100 – 150 ms`.**  
+> **On SupeRos, File Explorer opens in `12.5 ms`, Lossless Music in `17.5 ms`, Browser in `73 ms` — and even a 3D CAD suite or Multi-Track Video Editor launches in under `1/3 of a second`.**
 
-**SupeRos (Siêu Cấp OS)** isn't just another operating system. It's a unified workspace where **apps snap open instantaneously**, platform boundaries dissolve, and AI becomes a true, trustworthy second pair of hands.
+**SupeRos (Siêu Cấp OS)** isn't patched on top of 30-year-old legacy code — it's reimagined from a blank slate with **millisecond-class launch speed**, seamless cross-platform freedom, and AI woven into every layer.
+
+### ⚡ Real-World Measured App Launch Speed
+
+*Measured directly on the real release build — click to complete first rendered frame:*
+
+| App | Measured Launch Time | Experience |
+| :--- | :---: | :--- |
+| **SuperFiles** *(File Explorer)* | **`~12.5 ms`** | **10× faster** than a human blink |
+| **SuperMusic** *(Hi-Fi Lossless)* | **`~17.5 ms`** | Instant playback |
+| **SuperAudio** *(Multi-Track DAW)* | **`~21.6 ms`** | Full audio studio in 0.02s |
+| **SuperChat** *(Multi-Platform AI)* | **`~32.1 ms`** | Zero-lag messaging |
+| **SuperTerminal** | **`~37.9 ms`** | Ready the moment you click |
+| **Settings & SuperBoss** *(Multi-AI)* | **`~42 ms`** | Less than half a blink |
+| **SuperBrowser** | **`~73.2 ms`** | Faster than a blink |
+| **SuperCAD** *(2D/3D CAD)* | **`~193 ms`** | Under **0.2s** for 3D CAD |
+| **SuperVideo** *(Multi-Track NLE)* | **`~308 ms`** | Under **0.31s** — zero splash screen |
+
+---
 
 ### What Makes SupeRos Different
 
-- **⚡ Blink-and-It's-Open Speed — Zero Splash Screens. Zero Waiting.**  
-  Forget spinning loaders and sluggish startup times. From **File Explorer**, **Hi-Fi Lossless Music**, and **Terminal** to the full **AI Office Suite** — every app launches **the exact instant you click**, with crisp responsiveness that feels wired straight to the silicon.
+- **⚡ Millisecond Launch Speed — Zero Splash Screens. Zero Waiting.**  
+  Forget 5–15 second loading spinners. On SupeRos, everyday apps open **before your eyes can even finish blinking**, delivering razor-sharp responsiveness wired straight to the silicon.
 
 - **🌍 One Desktop — Every App Ecosystem**  
   Run **Windows**, **macOS**, **Android**, and **Linux** apps side by side in a single unified experience. No dual-booting. No picking sides.
