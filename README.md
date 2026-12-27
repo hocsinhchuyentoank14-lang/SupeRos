@@ -1,7 +1,7 @@
 <div align="center">
 
 # SupeROs · Siêu Cấp OS
-suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô...
+Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô...
 
 ### Một hệ điều hành. Mọi thế giới ứng dụng. Trí tuệ nhân tạo trong từng nhịp thở.
 *One OS. Every App World. Intelligence Woven Into Every Layer.*
