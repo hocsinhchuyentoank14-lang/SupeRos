@@ -3,6 +3,10 @@
 # SupeRos · Siêu Cấp OS
 Suport mobile, tablet, pc, máy giặt, điều hoà, tivi, tủ lạnh, ô tô...
 
+Tình trạng:
+Ring 0: Complete
+Ring 3 : .....loading
+
 ### Một hệ điều hành. Mọi thế giới ứng dụng. Mở app từ `12,5 ms` — nhanh hơn cả một cái chớp mắt.
 *One OS. Every App World. Apps Open From `12.5 ms` — Faster Than a Human Blink.*
 
